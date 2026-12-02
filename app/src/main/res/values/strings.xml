@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Pulse Blocks</string>
+    <string name="tagline">NEON 3D ARCADE PUZZLE</string>
+    <string name="play_now">PLAY NOW</string>
+    <string name="mode_arcade">ARCADE PULSE</string>
+    <string name="mode_arcade_desc">Endless 8×8 • Build Combos &amp; Overdrive</string>
+    <string name="mode_blitz">BLITZ 90s</string>
+    <string name="mode_blitz_desc">90s Rush • Clears Add +3s &amp; 2× Score</string>
+    <string name="score_label">SCORE</string>
+    <string name="best_label">BEST</string>
+    <string name="combo_label">COMBO</string>
+    <string name="overdrive_label">PULSE</string>
+    <string name="time_label">TIME</string>
+    <string name="paused_title">GAME PAUSED</string>
+    <string name="resume">RESUME</string>
+    <string name="restart">RESTART</string>
+    <string name="home">HOME</string>
+    <string name="game_over_title">OUT OF MOVES</string>
+    <string name="time_up_title">TIME UP!</string>
+    <string name="new_record">NEW RECORD!</string>
+    <string name="final_score">FINAL SCORE</string>
+    <string name="max_combo">MAX COMBO</string>
+    <string name="lines_cleared">LINES CLEARED</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="settings_title">SETTINGS &amp; GUIDE</string>
+    <string name="sound_fx">Arcade Sound FX</string>
+    <string name="haptic_fx">Tactile Haptics</string>
+    <string name="how_to_play">HOW TO PLAY</string>
+    <string name="close">DONE</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_sound">Toggle sound effects</string>
+    <string name="cd_settings">Open settings and guide</string>
+    <string name="cd_back">Back</string>
+</resources>

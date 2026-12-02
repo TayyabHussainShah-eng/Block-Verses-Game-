@@ -1,0 +1,6 @@
+{
+  "name": "Pulse Blocks",
+  "description": "A neon 3D block puzzle arcade game with glossy beveled cubes, shockwave line clears, and combo effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
